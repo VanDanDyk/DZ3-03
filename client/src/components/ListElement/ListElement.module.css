@@ -1,0 +1,15 @@
+.listEl{
+    width: 100%;
+    min-height: 20%;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    border: 1px solid var(--BorderCol);
+    padding: 1%;
+    margin-top: 3%
+}
+
+.listEl > span:last-child{
+    margin-left: 1.5%;
+}

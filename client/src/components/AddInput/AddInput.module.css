@@ -1,0 +1,53 @@
+.inputCont{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--BorderCol);
+    color: var(--BorderCol);
+    position: relative;
+    background: repeating-linear-gradient(-50deg, var(--AdditionCol) 0, var(--AdditionCol) 1px, transparent 1px, transparent 5px);
+}
+
+.toDoInput{
+    resize: none;
+    height: 100%;
+    width: 80%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    padding: 2%;
+    color: var(--BorderCol);
+    font-family: "Delius Swash Caps", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 13px;
+}
+
+.counter{
+    width: 100%;
+    position: absolute;
+    top: 78%;
+    text-align: center;
+}
+
+.addButton{
+    height: 50%;
+    aspect-ratio: 1;
+    border: 1px solid var(--BorderCol);
+    background: repeating-linear-gradient(50deg, var(--AdditionCol) 0,  var(--AdditionCol) 1px, transparent 1px, transparent 5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 2.5%;
+    backdrop-filter: blur(1px);
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.addButton span{
+    height: 100%;
+}

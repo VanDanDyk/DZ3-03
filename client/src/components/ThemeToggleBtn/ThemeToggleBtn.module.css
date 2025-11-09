@@ -1,0 +1,7 @@
+.themeBtn{
+    height: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: var(--BorderCol) 1px solid;
+    background:  repeating-linear-gradient(50deg, var(--AdditionCol) 0, var(--AdditionCol) 1px, transparent 1px, transparent 5px);    
+}

@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Delius+Swash+Caps&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body,#root{
+  height: 100%;
+  width: 100%;
+  font-family: "Delius Swash Caps", cursive;
+  font-weight: 600;
+  font-style: normal;
+}
+
+#root.black{
+  --BackCol: #111111;
+  --BorderCol: #EDEDED;
+  --AdditionCol: #5197D7;
+}
+
+#root.white{
+  --BackCol: #EDEDED;
+  --BorderCol: #111111;
+  --AdditionCol: #5197D7;
+}
+
+#root.blue{
+  --BackCol: #111111;
+  --BorderCol: #5197D7;
+  --AdditionCol: #EDEDED;
+}
+
+#root{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--BackCol);
+  color: var(--BorderCol)
+}
+

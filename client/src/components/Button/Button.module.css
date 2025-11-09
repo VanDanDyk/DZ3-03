@@ -1,0 +1,18 @@
+.button{
+    height: 100%;
+    aspect-ratio: 1;
+    border: 1px solid var(--BorderCol);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5%;
+    background: repeating-linear-gradient(-50deg, var(--AdditionCol) 0, var(--AdditionCol) 1px, transparent 1px, transparent 5px);
+}
+
+
+.button > svg {
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+
